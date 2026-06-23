@@ -1,0 +1,70 @@
+/* FULL SCREEN BACKGROUND */
+.health-container{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(to right, #56ab2f, #a8e063);
+  position:relative;
+  background-image:url("./images/img6.jpeg");
+ background-size:100%;
+ background-position:center;
+ background-repeat:no-repeat;
+}
+
+/* GLASS CARD */
+.health-box{
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.15);
+  border-radius:15px;
+  padding:40px;
+  box-shadow:0 8px 32px rgba(0,0,0,0.3);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+/* TITLE */
+.health-title{
+  font-size:28px;
+  color:rgb(14, 14, 14);
+  margin-bottom:15px;
+}
+
+/* INPUT */
+.health-input{
+  width:260px;
+  padding:12px;
+  margin:8px;
+  border-radius:8px;
+  border:none;
+  outline:none;
+}
+
+/* BUTTON */
+.submit-btn{
+  padding:12px 20px;
+  background:#2e7d32;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* BACK */
+.back-btn{
+  position:absolute;
+  top:20px;
+  left:20px;
+  font-size:28px;
+  font-weight:bold;
+  color:white;
+  background:none;
+  border:none;
+}
+
+/* ERROR */
+.error-text{
+  color:#ffdddd;
+  margin-top:10px;
+}

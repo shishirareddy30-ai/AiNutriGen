@@ -1,0 +1,31 @@
+.auth-container{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  font-family:Arial;
+
+  background-image:url("./images/img4.jpeg");
+  background-size:100%;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+
+h2{
+  color:rgb(21, 21, 21);
+  font-size:70px;
+  margin-bottom:30px;
+}
+
+.auth-btn{
+  width:220px;
+  padding:12px;
+  margin:10px;
+  font-size:18px;
+  border:none;
+  border-radius:6px;
+  background:#eee8e8;
+  color:rgb(16, 15, 15);
+  cursor:pointer;
+}
